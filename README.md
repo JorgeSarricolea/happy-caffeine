@@ -5,12 +5,14 @@ Landing page for **Happy Caffeine** — café de especialidad / coffee roasters 
 ## Stack
 
 - Vite + React
-- Netlify (`netlify.toml`)
+- **Prod host:** Vercel (personal master creds) → https://happy-caffeine.vercel.app  
+  GitHub `main` is linked for continuous deploy. `netlify.toml` kept as optional alternate.
 
 ## Dev (ServerJS)
 
 ```bash
 cd ~/Documents/projects/happy-caffeine
+# needs Node >= 22.12 (fnm use 22)
 npm install
 npm run dev
 ```
