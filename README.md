@@ -21,6 +21,12 @@ npm run dev
 
 See [`.agents/brand.md`](./.agents/brand.md). Seal + social creatives under `public/brand` and `public/images` (scraped placeholders until a real shoot).
 
+## SEO / share card
+
+- Absolute OG/Twitter tags point at `https://happy-caffeine.vercel.app/share.jpg` (1200×630).
+- Regenerate after brand changes: `npm run og:generate`
+- WhatsApp/FB cache OG hard — after deploy, refresh with [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) (Scrape Again).
+
 ## Contacts wired in the LP
 
 | Channel | Value |

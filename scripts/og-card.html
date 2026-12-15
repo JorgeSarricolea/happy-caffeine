@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Figtree:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        font-family: Figtree, system-ui, sans-serif;
+        background: #2a0e10;
+        color: #f2e4d4;
+      }
+      .card {
+        width: 1200px;
+        height: 630px;
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        align-items: center;
+        padding: 56px 64px;
+        gap: 40px;
+        background:
+          radial-gradient(ellipse 180px 240px at 12% 20%, rgba(196, 90, 56, 0.35), transparent 70%),
+          radial-gradient(ellipse 160px 200px at 88% 78%, rgba(240, 180, 41, 0.14), transparent 70%),
+          #2a0e10;
+        position: relative;
+      }
+      .copy {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        max-width: 620px;
+      }
+      .kicker {
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #c45a38;
+      }
+      h1 {
+        font-family: 'Dela Gothic One', system-ui, sans-serif;
+        font-size: 64px;
+        line-height: 1.05;
+        font-weight: 400;
+        letter-spacing: -0.02em;
+      }
+      h1 span {
+        color: #f0b429;
+      }
+      .lede {
+        font-size: 26px;
+        line-height: 1.35;
+        color: rgba(242, 228, 212, 0.88);
+        max-width: 34ch;
+      }
+      .meta {
+        margin-top: 8px;
+        font-size: 22px;
+        font-weight: 600;
+        color: rgba(242, 228, 212, 0.7);
+      }
+      .seal-wrap {
+        display: grid;
+        place-items: center;
+      }
+      .seal {
+        width: 420px;
+        height: 420px;
+        border-radius: 50%;
+        object-fit: contain;
+        box-shadow:
+          0 28px 60px rgba(0, 0, 0, 0.45),
+          0 0 0 12px rgba(196, 90, 56, 0.28);
+      }
+      .brand {
+        position: absolute;
+        left: 64px;
+        bottom: 36px;
+        font-size: 18px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: rgba(242, 228, 212, 0.55);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="copy">
+        <p class="kicker">Café de especialidad · Cd. del Carmen</p>
+        <h1>Buen café.<br /><span>Momentos felices.</span></h1>
+        <p class="lede">
+          Happy Caffeine — coffee roasters en Centro. Visítanos o pide por WhatsApp.
+        </p>
+        <p class="meta">Calle 25 entre 36 y 36C · 938 278 2535</p>
+      </div>
+      <div class="seal-wrap">
+        <img class="seal" src="../public/brand/seal-logo.jpg" alt="Happy Caffeine" width="420" height="420" />
+      </div>
+      <p class="brand">happycaffeine.cme</p>
+    </div>
+  </body>
+</html>
