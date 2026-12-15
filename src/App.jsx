@@ -111,7 +111,12 @@ function App() {
           <div className="story-texture" aria-hidden="true" />
           <div className="story-grid">
             <div className="story-mark" data-reveal="left">
-              <img src="/images/pattern.jpg" alt="" />
+              <img
+                src="/images/pattern.jpg"
+                alt="Patrón tipográfico Happy Caffeine"
+                width="960"
+                height="960"
+              />
             </div>
             <div className="story-copy" data-reveal="right">
               <h2>Tu nueva dosis de felicidad</h2>
