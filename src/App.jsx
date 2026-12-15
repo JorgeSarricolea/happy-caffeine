@@ -81,15 +81,6 @@ function App() {
               No somos simplemente una cafetería — somos el lugar donde el buen café se
               convierte en un momento feliz.
             </p>
-            <div className="cta-row">
-              <a className="btn btn-joy" href="#visitar">
-                Cómo llegar
-              </a>
-              <a className="btn btn-ghost" href={WHATSAPP} target="_blank" rel="noreferrer">
-                Pedir por WhatsApp
-              </a>
-            </div>
-            <p className="en-wink">Good coffee. Happy moments.</p>
           </div>
 
           <div className="hero-stage" data-reveal="scale">
@@ -101,6 +92,18 @@ function App() {
               height="520"
             />
             <div className="hero-orbit" aria-hidden="true" />
+          </div>
+
+          <div className="hero-actions" data-reveal="up">
+            <div className="cta-row">
+              <a className="btn btn-joy" href="#visitar">
+                Cómo llegar
+              </a>
+              <a className="btn btn-ghost" href={WHATSAPP} target="_blank" rel="noreferrer">
+                Pedir por WhatsApp
+              </a>
+            </div>
+            <p className="en-wink">Good coffee. Happy moments.</p>
           </div>
         </section>
 
