@@ -1,0 +1,62 @@
+:root {
+  --field: #2a0e10;
+  --field-mid: #3d1619;
+  --terracotta: #c45a38;
+  --foam: #f2e4d4;
+  --foam-dim: #e6d2bc;
+  --ink: #140808;
+  --ink-soft: rgba(20, 8, 8, 0.72);
+  --joy: #f0b429;
+  --joy-ink: #2a1600;
+  --leaf: #3f6b45;
+  --mist: rgba(242, 228, 212, 0.12);
+  --display: 'Dela Gothic One', system-ui, sans-serif;
+  --body: 'Figtree', system-ui, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--body);
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--foam);
+  background: var(--field);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: var(--joy);
+  color: var(--joy-ink);
+}

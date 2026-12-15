@@ -1,0 +1,29 @@
+# Happy Caffeine
+
+Landing page for **Happy Caffeine** — café de especialidad / coffee roasters in Centro, Ciudad del Carmen.
+
+## Stack
+
+- Vite + React
+- Netlify (`netlify.toml`)
+
+## Dev (ServerJS)
+
+```bash
+cd ~/Documents/projects/happy-caffeine
+npm install
+npm run dev
+```
+
+## Brand
+
+See [`.agents/brand.md`](./.agents/brand.md). Seal + social creatives under `public/brand` and `public/images` (scraped placeholders until a real shoot).
+
+## Contacts wired in the LP
+
+| Channel | Value |
+|---------|--------|
+| WhatsApp / phone | +52 938 278 2535 |
+| Maps | Calle 25 entre 36 y 36C, Centro |
+| Instagram | [@happycaffeine.cme](https://www.instagram.com/happycaffeine.cme/) |
+| Facebook | [Happy Caffeine](https://www.facebook.com/profile.php?id=61596178871741) |
