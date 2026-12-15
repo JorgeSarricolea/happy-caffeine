@@ -730,7 +730,7 @@ main,
   }
 }
 
-@media (max-width: 379px) {
+@media (max-width: 320px) {
   .brand-chip span {
     display: none;
   }
