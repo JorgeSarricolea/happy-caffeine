@@ -110,14 +110,6 @@ function App() {
         <section className="story" id="historia">
           <div className="story-texture" aria-hidden="true" />
           <div className="story-grid">
-            <div className="story-mark" data-reveal="left">
-              <img
-                src="/images/pattern.jpg"
-                alt="Patrón tipográfico Happy Caffeine"
-                width="960"
-                height="960"
-              />
-            </div>
             <div className="story-copy" data-reveal="right">
               <h2>Tu nueva dosis de felicidad</h2>
               <p>
@@ -131,6 +123,14 @@ function App() {
               <a className="text-link" href={IG} target="_blank" rel="noreferrer">
                 Ver el día a día en Instagram →
               </a>
+            </div>
+            <div className="story-mark" data-reveal="left">
+              <img
+                src="/images/pattern.jpg"
+                alt="Patrón tipográfico Happy Caffeine"
+                width="960"
+                height="960"
+              />
             </div>
           </div>
         </section>
