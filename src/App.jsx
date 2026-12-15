@@ -93,11 +93,6 @@ function App() {
           </div>
 
           <div className="hero-stage" data-reveal="scale">
-            <div className="steam" aria-hidden="true">
-              <span />
-              <span />
-              <span />
-            </div>
             <img
               className="hero-seal"
               src="/brand/seal-logo.jpg"
